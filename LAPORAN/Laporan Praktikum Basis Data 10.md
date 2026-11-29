@@ -1,4 +1,4 @@
-Laporan Praktikum Basis Data - Pertemuan 10
+Laporan Praktikum Basis Data
 
 Nama: Vika Desty Enzelia
 
