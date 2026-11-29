@@ -59,7 +59,7 @@ Laporan dan praktikum ini disusun dengan bantuan AI sebagai mitra diskusi dalam 
 10.Bukti Git
 
 Tautan Repositori: https://github.com/vikaenzelia/basisdata-079
-git push: 4be5948
+git push: fc54a40
 
 Checklist
 
