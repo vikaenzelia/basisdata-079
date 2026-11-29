@@ -98,7 +98,7 @@ Dalam penyusunan praktikum Pertemuan 10 ini, alat bantu AI digunakan untuk memve
 
 Tautan Repositori: https://github.com/vikaenzelia/basisdata-079
 
-Hash Commit: 7b840b7
+Hash Commit: 759d5599
 
 Checklist
 
