@@ -105,7 +105,7 @@ Dalam penyusunan praktikum Pertemuan 10 ini, alat bantu AI digunakan untuk memve
 
 ## 10. Bukti Git
 
-- **Tautan Repositori:**
+- **Tautan Repositori:** https://github.com/vikaenzelia/basisdata-079
 - **Hash Commit:** 
 
 ## Checklist

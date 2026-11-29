@@ -62,10 +62,15 @@ Tautan Repositori: https://github.com/vikaenzelia/basisdata-079
 git push: 4be5948
 
 Checklist
-- [x] Laporan ditulis dengan format Markdown dalam folder laporan
-- [x] Semua screenshot terminal telah disertakan dengan keterangan
-- [x] Jawaban titik analisis diisi lengkap
-- [x] Hasil latihan dan modifikasi (Bagian E) disertakan
-- [x] File skrip p09_agregasi_kopma_079.sql dan p09_agregasi_079.sql lengkap
-- [x] Kueri agregasi, GROUP BY, WITH ROLLUP, dan HAVING teruji dengan ONLY_FULL_GROUP_BY aktif
-- [x] Seluruh perubahan telah di-commit dan di-push ke GitHub
+
+[x] Identitas Laporan Lengkap
+[x] Tujuan Praktikum Ditulis Ulang
+[x] Ringkasan Dasar Teori
+[x] Tangkapan Layar / Teks Hasil Percobaan Disertakan
+[x] Seluruh Titik Analisis Dijawab Berurutan
+[x] Latihan E1 dan E2 Diselesaikan
+[x] Milestone Proyek Diselesaikan
+[x] Pembahasan dan Kendala Dicatat
+[x] Kesimpulan Tersusun
+[x] Pernyataan Penggunaan AI Disertakan
+[x] Bukti Tautan Git dan Hash Commit Valid
