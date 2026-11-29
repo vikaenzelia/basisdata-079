@@ -1,9 +1,13 @@
 Laporan Praktikum Basis Data - Pertemuan 10
 
 Nama: Vika Desty Enzelia
+
 NPM: 25430079
+
 Kelas: C
+
 Dosen Pengampu: Dedi Irawan, S.Kom., M.T.I.
+
 Tanggal: 29 November 2026
 
 1. Tujuan Praktikum
@@ -93,18 +97,29 @@ Dalam penyusunan praktikum Pertemuan 10 ini, alat bantu AI digunakan untuk memve
 10. Bukti Git
 
 Tautan Repositori: https://github.com/vikaenzelia/basisdata-079
-Hash Commit: 45e921c
+
+Hash Commit: 7b840b7
 
 Checklist
 
 [x] Identitas Laporan Lengkap
+
 [x] Tujuan Praktikum Ditulis Ulang
+
 [x] Ringkasan Dasar Teori
+
 [x] Tangkapan Layar / Teks Hasil Percobaan Disertakan
+
 [x] Seluruh Titik Analisis Dijawab Berurutan
+
 [x] Latihan E1 dan E2 Diselesaikan
+
 [x] Milestone Proyek Diselesaikan
+
 [x] Pembahasan dan Kendala Dicatat
+
 [x] Kesimpulan Tersusun
+
 [x] Pernyataan Penggunaan AI Disertakan
+
 [x] Bukti Tautan Git dan Hash Commit Valid
